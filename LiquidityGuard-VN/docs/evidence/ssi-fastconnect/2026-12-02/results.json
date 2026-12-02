@@ -1,0 +1,51 @@
+{
+  "source": "SSI FastConnect V3 Market Data",
+  "started_at": "2026-12-02T14:12:59+07:00",
+  "sdk_version": "3.3.2",
+  "price_units": {
+    "Quote": {
+      "documented": null,
+      "verified_live": false
+    },
+    "Trade": {
+      "documented": "VND",
+      "verified_live": false
+    },
+    "OHLCV": {
+      "documented": null,
+      "verified_live": false
+    }
+  },
+  "symbols": [
+    "HPG",
+    "FPT",
+    "SSI"
+  ],
+  "ohlcv": {
+    "symbol": "HPG",
+    "from": "2026-11-22",
+    "to": "2026-12-01"
+  },
+  "checks": {
+    "Authentication": {
+      "status": "PASS"
+    },
+    "Quote": {
+      "status": "PASS",
+      "valid_messages": 11
+    },
+    "Trade": {
+      "status": "PASS",
+      "valid_messages": 2
+    },
+    "OHLCV": {
+      "status": "PASS",
+      "rows_validated": 6
+    },
+    "Reconnect": {
+      "status": "PASS",
+      "connections_opened": 2,
+      "forced_socket_close": true
+    }
+  }
+}

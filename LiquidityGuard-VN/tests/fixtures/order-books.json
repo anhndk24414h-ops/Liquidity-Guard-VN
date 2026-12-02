@@ -1,0 +1,5500 @@
+{
+  "schema_version": "1",
+  "origin": "SYNTHETIC",
+  "as_of": "2026-11-23T09:17:05+07:00",
+  "events": [
+    {
+      "kind": "CONNECTION",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-CONNECTION-0-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "status": "CONNECTED"
+      }
+    },
+    {
+      "kind": "SESSION",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-SESSION-1-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "session": "CONTINUOUS"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-2-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "CONNECTION",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-CONNECTION-34-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "status": "CONNECTED"
+      }
+    },
+    {
+      "kind": "SESSION",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-SESSION-35-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "session": "CONTINUOUS"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-36-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "CONNECTION",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-CONNECTION-68-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "status": "CONNECTED"
+      }
+    },
+    {
+      "kind": "SESSION",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-SESSION-69-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "session": "CONTINUOUS"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-70-prior",
+      "source_timestamp": "2026-11-20T09:15:00+07:00",
+      "received_timestamp": "2026-11-20T09:15:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-4-prior",
+      "source_timestamp": "2026-11-20T09:15:10+07:00",
+      "received_timestamp": "2026-11-20T09:15:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1760
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-38-prior",
+      "source_timestamp": "2026-11-20T09:15:10+07:00",
+      "received_timestamp": "2026-11-20T09:15:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1040
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-72-prior",
+      "source_timestamp": "2026-11-20T09:15:10+07:00",
+      "received_timestamp": "2026-11-20T09:15:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            480
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-6-prior",
+      "source_timestamp": "2026-11-20T09:15:20+07:00",
+      "received_timestamp": "2026-11-20T09:15:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-40-prior",
+      "source_timestamp": "2026-11-20T09:15:20+07:00",
+      "received_timestamp": "2026-11-20T09:15:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-74-prior",
+      "source_timestamp": "2026-11-20T09:15:20+07:00",
+      "received_timestamp": "2026-11-20T09:15:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-8-prior",
+      "source_timestamp": "2026-11-20T09:15:30+07:00",
+      "received_timestamp": "2026-11-20T09:15:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1760
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-42-prior",
+      "source_timestamp": "2026-11-20T09:15:30+07:00",
+      "received_timestamp": "2026-11-20T09:15:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1040
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-76-prior",
+      "source_timestamp": "2026-11-20T09:15:30+07:00",
+      "received_timestamp": "2026-11-20T09:15:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            480
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-10-prior",
+      "source_timestamp": "2026-11-20T09:15:40+07:00",
+      "received_timestamp": "2026-11-20T09:15:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-44-prior",
+      "source_timestamp": "2026-11-20T09:15:40+07:00",
+      "received_timestamp": "2026-11-20T09:15:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-78-prior",
+      "source_timestamp": "2026-11-20T09:15:40+07:00",
+      "received_timestamp": "2026-11-20T09:15:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-12-prior",
+      "source_timestamp": "2026-11-20T09:15:50+07:00",
+      "received_timestamp": "2026-11-20T09:15:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1760
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-46-prior",
+      "source_timestamp": "2026-11-20T09:15:50+07:00",
+      "received_timestamp": "2026-11-20T09:15:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1040
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-80-prior",
+      "source_timestamp": "2026-11-20T09:15:50+07:00",
+      "received_timestamp": "2026-11-20T09:15:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            480
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-14-prior",
+      "source_timestamp": "2026-11-20T09:16:00+07:00",
+      "received_timestamp": "2026-11-20T09:16:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-48-prior",
+      "source_timestamp": "2026-11-20T09:16:00+07:00",
+      "received_timestamp": "2026-11-20T09:16:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-82-prior",
+      "source_timestamp": "2026-11-20T09:16:00+07:00",
+      "received_timestamp": "2026-11-20T09:16:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-16-prior",
+      "source_timestamp": "2026-11-20T09:16:10+07:00",
+      "received_timestamp": "2026-11-20T09:16:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1760
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-50-prior",
+      "source_timestamp": "2026-11-20T09:16:10+07:00",
+      "received_timestamp": "2026-11-20T09:16:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1040
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-84-prior",
+      "source_timestamp": "2026-11-20T09:16:10+07:00",
+      "received_timestamp": "2026-11-20T09:16:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            480
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-18-prior",
+      "source_timestamp": "2026-11-20T09:16:20+07:00",
+      "received_timestamp": "2026-11-20T09:16:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-52-prior",
+      "source_timestamp": "2026-11-20T09:16:20+07:00",
+      "received_timestamp": "2026-11-20T09:16:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-86-prior",
+      "source_timestamp": "2026-11-20T09:16:20+07:00",
+      "received_timestamp": "2026-11-20T09:16:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-20-prior",
+      "source_timestamp": "2026-11-20T09:16:30+07:00",
+      "received_timestamp": "2026-11-20T09:16:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1760
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-54-prior",
+      "source_timestamp": "2026-11-20T09:16:30+07:00",
+      "received_timestamp": "2026-11-20T09:16:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1040
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-88-prior",
+      "source_timestamp": "2026-11-20T09:16:30+07:00",
+      "received_timestamp": "2026-11-20T09:16:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            480
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-22-prior",
+      "source_timestamp": "2026-11-20T09:16:40+07:00",
+      "received_timestamp": "2026-11-20T09:16:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-56-prior",
+      "source_timestamp": "2026-11-20T09:16:40+07:00",
+      "received_timestamp": "2026-11-20T09:16:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-90-prior",
+      "source_timestamp": "2026-11-20T09:16:40+07:00",
+      "received_timestamp": "2026-11-20T09:16:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-24-prior",
+      "source_timestamp": "2026-11-20T09:16:50+07:00",
+      "received_timestamp": "2026-11-20T09:16:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1760
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-58-prior",
+      "source_timestamp": "2026-11-20T09:16:50+07:00",
+      "received_timestamp": "2026-11-20T09:16:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1040
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-92-prior",
+      "source_timestamp": "2026-11-20T09:16:50+07:00",
+      "received_timestamp": "2026-11-20T09:16:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            480
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-26-prior",
+      "source_timestamp": "2026-11-20T09:17:00+07:00",
+      "received_timestamp": "2026-11-20T09:17:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            1600
+          ],
+          [
+            29900,
+            2400
+          ],
+          [
+            29850,
+            4000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            600
+          ],
+          [
+            30050,
+            900
+          ],
+          [
+            30100,
+            2100
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-60-prior",
+      "source_timestamp": "2026-11-20T09:17:00+07:00",
+      "received_timestamp": "2026-11-20T09:17:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            880
+          ],
+          [
+            45350,
+            1440
+          ],
+          [
+            45300,
+            1760
+          ],
+          [
+            45250,
+            1280
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            390
+          ],
+          [
+            45550,
+            780
+          ],
+          [
+            45600,
+            1200
+          ],
+          [
+            45650,
+            1560
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-94-prior",
+      "source_timestamp": "2026-11-20T09:17:00+07:00",
+      "received_timestamp": "2026-11-20T09:17:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            320
+          ],
+          [
+            98400,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            300
+          ],
+          [
+            98700,
+            1080
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "CONNECTION",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-CONNECTION-0",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "status": "CONNECTED"
+      }
+    },
+    {
+      "kind": "SESSION",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-SESSION-1",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "session": "CONTINUOUS"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-2",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "CONNECTION",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-CONNECTION-34",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "status": "CONNECTED"
+      }
+    },
+    {
+      "kind": "SESSION",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-SESSION-35",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "session": "CONTINUOUS"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-36",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "CONNECTION",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-CONNECTION-68",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "status": "CONNECTED"
+      }
+    },
+    {
+      "kind": "SESSION",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-SESSION-69",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "session": "CONTINUOUS"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-70",
+      "source_timestamp": "2026-11-23T09:15:00+07:00",
+      "received_timestamp": "2026-11-23T09:15:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-3",
+      "source_timestamp": "2026-11-23T09:15:05+07:00",
+      "received_timestamp": "2026-11-23T09:15:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2100
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-37",
+      "source_timestamp": "2026-11-23T09:15:05+07:00",
+      "received_timestamp": "2026-11-23T09:15:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1200
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-71",
+      "source_timestamp": "2026-11-23T09:15:05+07:00",
+      "received_timestamp": "2026-11-23T09:15:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            500
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-4",
+      "source_timestamp": "2026-11-23T09:15:10+07:00",
+      "received_timestamp": "2026-11-23T09:15:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2200
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-38",
+      "source_timestamp": "2026-11-23T09:15:10+07:00",
+      "received_timestamp": "2026-11-23T09:15:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1300
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-72",
+      "source_timestamp": "2026-11-23T09:15:10+07:00",
+      "received_timestamp": "2026-11-23T09:15:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            600
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-5",
+      "source_timestamp": "2026-11-23T09:15:15+07:00",
+      "received_timestamp": "2026-11-23T09:15:15+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2300
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-39",
+      "source_timestamp": "2026-11-23T09:15:15+07:00",
+      "received_timestamp": "2026-11-23T09:15:15+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1400
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-73",
+      "source_timestamp": "2026-11-23T09:15:15+07:00",
+      "received_timestamp": "2026-11-23T09:15:15+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            700
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-6",
+      "source_timestamp": "2026-11-23T09:15:20+07:00",
+      "received_timestamp": "2026-11-23T09:15:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-40",
+      "source_timestamp": "2026-11-23T09:15:20+07:00",
+      "received_timestamp": "2026-11-23T09:15:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-74",
+      "source_timestamp": "2026-11-23T09:15:20+07:00",
+      "received_timestamp": "2026-11-23T09:15:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-7",
+      "source_timestamp": "2026-11-23T09:15:25+07:00",
+      "received_timestamp": "2026-11-23T09:15:25+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2100
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-41",
+      "source_timestamp": "2026-11-23T09:15:25+07:00",
+      "received_timestamp": "2026-11-23T09:15:25+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1200
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-75",
+      "source_timestamp": "2026-11-23T09:15:25+07:00",
+      "received_timestamp": "2026-11-23T09:15:25+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            500
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-8",
+      "source_timestamp": "2026-11-23T09:15:30+07:00",
+      "received_timestamp": "2026-11-23T09:15:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2200
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-42",
+      "source_timestamp": "2026-11-23T09:15:30+07:00",
+      "received_timestamp": "2026-11-23T09:15:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1300
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-76",
+      "source_timestamp": "2026-11-23T09:15:30+07:00",
+      "received_timestamp": "2026-11-23T09:15:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            600
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-TRADE-28",
+      "source_timestamp": "2026-11-23T09:15:32+07:00",
+      "received_timestamp": "2026-11-23T09:15:32+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 30000,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 100
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-TRADE-62",
+      "source_timestamp": "2026-11-23T09:15:32+07:00",
+      "received_timestamp": "2026-11-23T09:15:32+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 45500,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 100
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-TRADE-96",
+      "source_timestamp": "2026-11-23T09:15:32+07:00",
+      "received_timestamp": "2026-11-23T09:15:32+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 98600,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 100
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-9",
+      "source_timestamp": "2026-11-23T09:15:35+07:00",
+      "received_timestamp": "2026-11-23T09:15:35+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2300
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-43",
+      "source_timestamp": "2026-11-23T09:15:35+07:00",
+      "received_timestamp": "2026-11-23T09:15:35+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1400
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-77",
+      "source_timestamp": "2026-11-23T09:15:35+07:00",
+      "received_timestamp": "2026-11-23T09:15:35+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            700
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-10",
+      "source_timestamp": "2026-11-23T09:15:40+07:00",
+      "received_timestamp": "2026-11-23T09:15:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-44",
+      "source_timestamp": "2026-11-23T09:15:40+07:00",
+      "received_timestamp": "2026-11-23T09:15:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-78",
+      "source_timestamp": "2026-11-23T09:15:40+07:00",
+      "received_timestamp": "2026-11-23T09:15:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-11",
+      "source_timestamp": "2026-11-23T09:15:45+07:00",
+      "received_timestamp": "2026-11-23T09:15:45+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2100
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-45",
+      "source_timestamp": "2026-11-23T09:15:45+07:00",
+      "received_timestamp": "2026-11-23T09:15:45+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1200
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-79",
+      "source_timestamp": "2026-11-23T09:15:45+07:00",
+      "received_timestamp": "2026-11-23T09:15:45+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            500
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-12",
+      "source_timestamp": "2026-11-23T09:15:50+07:00",
+      "received_timestamp": "2026-11-23T09:15:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2200
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-46",
+      "source_timestamp": "2026-11-23T09:15:50+07:00",
+      "received_timestamp": "2026-11-23T09:15:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1300
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-80",
+      "source_timestamp": "2026-11-23T09:15:50+07:00",
+      "received_timestamp": "2026-11-23T09:15:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            600
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-13",
+      "source_timestamp": "2026-11-23T09:15:55+07:00",
+      "received_timestamp": "2026-11-23T09:15:55+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2300
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-47",
+      "source_timestamp": "2026-11-23T09:15:55+07:00",
+      "received_timestamp": "2026-11-23T09:15:55+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1400
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-81",
+      "source_timestamp": "2026-11-23T09:15:55+07:00",
+      "received_timestamp": "2026-11-23T09:15:55+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            700
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-14",
+      "source_timestamp": "2026-11-23T09:16:00+07:00",
+      "received_timestamp": "2026-11-23T09:16:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-48",
+      "source_timestamp": "2026-11-23T09:16:00+07:00",
+      "received_timestamp": "2026-11-23T09:16:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-82",
+      "source_timestamp": "2026-11-23T09:16:00+07:00",
+      "received_timestamp": "2026-11-23T09:16:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-TRADE-29",
+      "source_timestamp": "2026-11-23T09:16:02+07:00",
+      "received_timestamp": "2026-11-23T09:16:02+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 30000,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 200
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-TRADE-63",
+      "source_timestamp": "2026-11-23T09:16:02+07:00",
+      "received_timestamp": "2026-11-23T09:16:02+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 45500,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 200
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-TRADE-97",
+      "source_timestamp": "2026-11-23T09:16:02+07:00",
+      "received_timestamp": "2026-11-23T09:16:02+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 98600,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 200
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-15",
+      "source_timestamp": "2026-11-23T09:16:05+07:00",
+      "received_timestamp": "2026-11-23T09:16:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2100
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-49",
+      "source_timestamp": "2026-11-23T09:16:05+07:00",
+      "received_timestamp": "2026-11-23T09:16:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1200
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-83",
+      "source_timestamp": "2026-11-23T09:16:05+07:00",
+      "received_timestamp": "2026-11-23T09:16:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            500
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-16",
+      "source_timestamp": "2026-11-23T09:16:10+07:00",
+      "received_timestamp": "2026-11-23T09:16:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2200
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-50",
+      "source_timestamp": "2026-11-23T09:16:10+07:00",
+      "received_timestamp": "2026-11-23T09:16:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1300
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-84",
+      "source_timestamp": "2026-11-23T09:16:10+07:00",
+      "received_timestamp": "2026-11-23T09:16:10+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            600
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-17",
+      "source_timestamp": "2026-11-23T09:16:15+07:00",
+      "received_timestamp": "2026-11-23T09:16:15+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2300
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-51",
+      "source_timestamp": "2026-11-23T09:16:15+07:00",
+      "received_timestamp": "2026-11-23T09:16:15+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1400
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-85",
+      "source_timestamp": "2026-11-23T09:16:15+07:00",
+      "received_timestamp": "2026-11-23T09:16:15+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            700
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-18",
+      "source_timestamp": "2026-11-23T09:16:20+07:00",
+      "received_timestamp": "2026-11-23T09:16:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-52",
+      "source_timestamp": "2026-11-23T09:16:20+07:00",
+      "received_timestamp": "2026-11-23T09:16:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-86",
+      "source_timestamp": "2026-11-23T09:16:20+07:00",
+      "received_timestamp": "2026-11-23T09:16:20+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-19",
+      "source_timestamp": "2026-11-23T09:16:25+07:00",
+      "received_timestamp": "2026-11-23T09:16:25+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2100
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-53",
+      "source_timestamp": "2026-11-23T09:16:25+07:00",
+      "received_timestamp": "2026-11-23T09:16:25+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1200
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-87",
+      "source_timestamp": "2026-11-23T09:16:25+07:00",
+      "received_timestamp": "2026-11-23T09:16:25+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            500
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-20",
+      "source_timestamp": "2026-11-23T09:16:30+07:00",
+      "received_timestamp": "2026-11-23T09:16:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2200
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-54",
+      "source_timestamp": "2026-11-23T09:16:30+07:00",
+      "received_timestamp": "2026-11-23T09:16:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1300
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-88",
+      "source_timestamp": "2026-11-23T09:16:30+07:00",
+      "received_timestamp": "2026-11-23T09:16:30+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            600
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-TRADE-30",
+      "source_timestamp": "2026-11-23T09:16:32+07:00",
+      "received_timestamp": "2026-11-23T09:16:32+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 30000,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 300
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-TRADE-64",
+      "source_timestamp": "2026-11-23T09:16:32+07:00",
+      "received_timestamp": "2026-11-23T09:16:32+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 45500,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 300
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-TRADE-98",
+      "source_timestamp": "2026-11-23T09:16:32+07:00",
+      "received_timestamp": "2026-11-23T09:16:32+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 98600,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 300
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-21",
+      "source_timestamp": "2026-11-23T09:16:35+07:00",
+      "received_timestamp": "2026-11-23T09:16:35+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2300
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30010,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-55",
+      "source_timestamp": "2026-11-23T09:16:35+07:00",
+      "received_timestamp": "2026-11-23T09:16:35+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1400
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45510,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-89",
+      "source_timestamp": "2026-11-23T09:16:35+07:00",
+      "received_timestamp": "2026-11-23T09:16:35+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            700
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98620,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-22",
+      "source_timestamp": "2026-11-23T09:16:40+07:00",
+      "received_timestamp": "2026-11-23T09:16:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-56",
+      "source_timestamp": "2026-11-23T09:16:40+07:00",
+      "received_timestamp": "2026-11-23T09:16:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-90",
+      "source_timestamp": "2026-11-23T09:16:40+07:00",
+      "received_timestamp": "2026-11-23T09:16:40+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-23",
+      "source_timestamp": "2026-11-23T09:16:45+07:00",
+      "received_timestamp": "2026-11-23T09:16:45+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2100
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-57",
+      "source_timestamp": "2026-11-23T09:16:45+07:00",
+      "received_timestamp": "2026-11-23T09:16:45+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1200
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-91",
+      "source_timestamp": "2026-11-23T09:16:45+07:00",
+      "received_timestamp": "2026-11-23T09:16:45+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            500
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-24",
+      "source_timestamp": "2026-11-23T09:16:50+07:00",
+      "received_timestamp": "2026-11-23T09:16:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2200
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-58",
+      "source_timestamp": "2026-11-23T09:16:50+07:00",
+      "received_timestamp": "2026-11-23T09:16:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1300
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-92",
+      "source_timestamp": "2026-11-23T09:16:50+07:00",
+      "received_timestamp": "2026-11-23T09:16:50+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            600
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-25",
+      "source_timestamp": "2026-11-23T09:16:55+07:00",
+      "received_timestamp": "2026-11-23T09:16:55+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2300
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30020,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-59",
+      "source_timestamp": "2026-11-23T09:16:55+07:00",
+      "received_timestamp": "2026-11-23T09:16:55+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1400
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45520,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-93",
+      "source_timestamp": "2026-11-23T09:16:55+07:00",
+      "received_timestamp": "2026-11-23T09:16:55+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            700
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98640,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-26",
+      "source_timestamp": "2026-11-23T09:17:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-60",
+      "source_timestamp": "2026-11-23T09:17:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-94",
+      "source_timestamp": "2026-11-23T09:17:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:00+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-TRADE-31",
+      "source_timestamp": "2026-11-23T09:17:02+07:00",
+      "received_timestamp": "2026-11-23T09:17:02+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 30000,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 400
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-TRADE-65",
+      "source_timestamp": "2026-11-23T09:17:02+07:00",
+      "received_timestamp": "2026-11-23T09:17:02+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 45500,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 400
+      }
+    },
+    {
+      "kind": "TRADE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-TRADE-99",
+      "source_timestamp": "2026-11-23T09:17:02+07:00",
+      "received_timestamp": "2026-11-23T09:17:02+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "price": 98600,
+        "quantity": 100,
+        "side": "B",
+        "cumulative_volume": 400
+      }
+    },
+    {
+      "kind": "OHLCV",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-OHLCV-32",
+      "source_timestamp": "2026-11-23T09:16:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:04+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "timeframe": "1m",
+        "open": 29950,
+        "high": 30000,
+        "low": 29850,
+        "close": 30000,
+        "volume": 5000,
+        "value_vnd": 150000000,
+        "adjustment_status": "UNADJUSTED"
+      }
+    },
+    {
+      "kind": "OHLCV",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-OHLCV-33",
+      "source_timestamp": "2026-11-20T00:00:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:04+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "timeframe": "1d",
+        "open": 29950,
+        "high": 30000,
+        "low": 29850,
+        "close": 30000,
+        "volume": 5000,
+        "value_vnd": 150000000,
+        "adjustment_status": "UNADJUSTED"
+      }
+    },
+    {
+      "kind": "OHLCV",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-OHLCV-66",
+      "source_timestamp": "2026-11-23T09:16:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:04+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "timeframe": "1m",
+        "open": 45400,
+        "high": 45500,
+        "low": 45250,
+        "close": 45500,
+        "volume": 5000,
+        "value_vnd": 227500000,
+        "adjustment_status": "UNADJUSTED"
+      }
+    },
+    {
+      "kind": "OHLCV",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-OHLCV-67",
+      "source_timestamp": "2026-11-20T00:00:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:04+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "timeframe": "1d",
+        "open": 45400,
+        "high": 45500,
+        "low": 45250,
+        "close": 45500,
+        "volume": 5000,
+        "value_vnd": 227500000,
+        "adjustment_status": "UNADJUSTED"
+      }
+    },
+    {
+      "kind": "OHLCV",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-OHLCV-100",
+      "source_timestamp": "2026-11-23T09:16:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:04+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "timeframe": "1m",
+        "open": 98500,
+        "high": 98600,
+        "low": 98400,
+        "close": 98600,
+        "volume": 5000,
+        "value_vnd": 493000000,
+        "adjustment_status": "UNADJUSTED"
+      }
+    },
+    {
+      "kind": "OHLCV",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-OHLCV-101",
+      "source_timestamp": "2026-11-20T00:00:00+07:00",
+      "received_timestamp": "2026-11-23T09:17:04+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "timeframe": "1d",
+        "open": 98500,
+        "high": 98600,
+        "low": 98400,
+        "close": 98600,
+        "volume": 5000,
+        "value_vnd": 493000000,
+        "adjustment_status": "UNADJUSTED"
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "HPG",
+      "exchange": "HOSE",
+      "event_id": "synthetic-HPG-QUOTE-27",
+      "source_timestamp": "2026-11-23T09:17:05+07:00",
+      "received_timestamp": "2026-11-23T09:17:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            29950,
+            2000
+          ],
+          [
+            29900,
+            3000
+          ],
+          [
+            29850,
+            5000
+          ]
+        ],
+        "asks": [
+          [
+            30000,
+            1000
+          ],
+          [
+            30050,
+            1500
+          ],
+          [
+            30100,
+            3500
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "VNM",
+      "exchange": "HOSE",
+      "event_id": "synthetic-VNM-QUOTE-61",
+      "source_timestamp": "2026-11-23T09:17:05+07:00",
+      "received_timestamp": "2026-11-23T09:17:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            45400,
+            1100
+          ],
+          [
+            45350,
+            1800
+          ],
+          [
+            45300,
+            2200
+          ],
+          [
+            45250,
+            1600
+          ]
+        ],
+        "asks": [
+          [
+            45500,
+            650
+          ],
+          [
+            45550,
+            1300
+          ],
+          [
+            45600,
+            2000
+          ],
+          [
+            45650,
+            2600
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "QUOTE",
+      "symbol": "FPT",
+      "exchange": "HOSE",
+      "event_id": "synthetic-FPT-QUOTE-95",
+      "source_timestamp": "2026-11-23T09:17:05+07:00",
+      "received_timestamp": "2026-11-23T09:17:05+07:00",
+      "payload": {
+        "price_unit": "VND",
+        "unit_verified": true,
+        "volume_unit": "SHARES",
+        "snapshot_status": "FULL",
+        "session": "CONTINUOUS",
+        "bids": [
+          [
+            98500,
+            400
+          ],
+          [
+            98400,
+            2000
+          ]
+        ],
+        "asks": [
+          [
+            98600,
+            500
+          ],
+          [
+            98700,
+            1800
+          ]
+        ]
+      }
+    }
+  ]
+}

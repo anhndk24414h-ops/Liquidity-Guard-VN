@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'self'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="liquidityguard-local-api" content="offline">
+  <title>LiquidityGuard VN</title>
+  <meta name="description" content="Phân tích thanh khoản cổ phiếu và so sánh quy mô lệnh tại từng mốc sổ lệnh.">
+  <link rel="stylesheet" href="style.css?v=c485332fbfc2">
+  <link rel="icon" type="image/png" href="brand.png?v=6ab6bccd5f6c">
+  <script src="engine.js?v=2641d103f77c" defer></script>
+  <script src="analysis.js?v=aebadc68d89c" defer></script>
+  <script src="welcome.js?v=112f0e11e870" defer></script>
+  <script src="app.js?v=7d4d0b8cefda" defer></script>
+</head>
+<body>
+  <main id="welcome-view" class="welcome" aria-labelledby="welcome-title">
+    <header class="welcome-header">
+      <img class="brand-mark" src="brand.png?v=6ab6bccd5f6c" width="40" height="40" alt="">
+      <span>Đồ án cuối kỳ</span>
+    </header>
+    <div class="welcome-center">
+      <div class="welcome-intro">
+        <h1 id="welcome-title" tabindex="-1">LiquidityGuard <span>VN</span></h1>
+        <p class="welcome-subtitle">Phân tích rủi ro thanh khoản từ sổ lệnh</p>
+        <p class="welcome-summary">Một lệnh lớn có thể phải khớp qua nhiều mức giá hoặc chỉ khớp một phần. Chọn một mốc sổ lệnh cổ phiếu Việt Nam để đánh giá khả năng khớp và chi phí quét theo từng quy mô.</p>
+        <a class="start-button" id="start-analysis" href="#tong-quan">BẮT ĐẦU</a>
+        <noscript><p class="welcome-summary">Bật JavaScript để sử dụng bảng phân tích.</p></noscript>
+      </div>
+    </div>
+    <div class="welcome-flow" aria-hidden="true"><canvas id="flow-canvas"></canvas></div>
+  </main>
+
+  <header class="masthead" id="workspace-header" hidden>
+    <div class="mast-inner">
+      <a class="identity" id="back-to-welcome" href="#gioi-thieu" aria-label="LiquidityGuard VN · Về màn hình chào"><img class="brand-mark" src="brand.png?v=6ab6bccd5f6c" width="38" height="38" alt=""><span>LiquidityGuard <b>VN</b></span></a>
+      <nav class="view-nav" aria-label="Màn hình làm việc">
+        <a href="#tong-quan" data-view="overview" aria-current="page">Tổng quan</a>
+        <a href="#phan-tich-quy-mo" data-view="simulation">Phân tích quy mô lệnh</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" hidden>
+    <div class="view-header">
+      <div><h1 id="main-title" tabindex="-1">Tổng quan thanh khoản</h1><p id="view-guide">Chọn mã và kéo thanh phát lại để xem sổ lệnh tại từng thời điểm.</p></div>
+      <div class="view-actions">
+        <a id="simulation-shortcut" href="#phan-tich-quy-mo" class="button" hidden>Phân tích tại mốc này</a>
+      </div>
+    </div>
+    <p id="import-error" role="alert" class="error-box" hidden></p>
+    <p id="capture-status" role="status" class="capture-status" hidden></p>
+
+    <section class="panel market-query" id="market-query" aria-labelledby="query-title" hidden>
+      <div class="panel-head"><div><h2 id="query-title">Tra cứu sổ lệnh</h2><p id="catalog-status" role="status">Đang tải danh sách mã…</p></div></div>
+      <form id="query-form" class="query-form">
+        <label><span>Sàn</span><select id="query-board"><option value="HOSE">HOSE</option><option value="HNX">HNX</option><option value="UPCOM">UPCoM</option></select></label>
+        <div class="query-field">
+          <label for="query-symbol">Mã cổ phiếu</label>
+          <div class="symbol-picker" id="symbol-picker">
+            <input id="query-symbol" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="query-symbol-list" maxlength="100" autocomplete="off" placeholder="Tìm mã, tên">
+            <button id="query-symbol-toggle" class="query-symbol-toggle" type="button" aria-label="Mở danh sách mã" aria-expanded="false" aria-controls="query-symbol-list"></button>
+            <ul id="query-symbol-list" class="query-symbol-list" role="listbox" aria-label="Danh sách mã theo sàn" hidden></ul>
+          </div>
+        </div>
+        <div class="query-field">
+          <label for="query-day">Ngày giao dịch</label>
+          <div class="query-date">
+            <input id="query-day" type="text" inputmode="numeric" placeholder="dd/mm/yyyy" maxlength="10" autocomplete="off" required>
+            <button id="query-calendar-toggle" class="query-calendar-toggle" type="button" aria-label="Chọn ngày trên lịch" hidden>Lịch</button>
+            <input id="query-calendar" class="query-native-calendar" type="date" min="1990-01-01" max="2100-12-31" tabindex="-1" aria-hidden="true">
+          </div>
+        </div>
+        <button id="query-submit" class="button" type="submit" disabled>Kiểm tra</button>
+      </form>
+    </section>
+
+    <section class="panel" id="ohlcv-panel" aria-labelledby="ohlcv-title" hidden>
+      <div class="panel-head"><div><h2 id="ohlcv-title">Thanh khoản giao dịch theo phiên</h2><p id="ohlcv-caption"></p></div></div>
+      <div class="results daily-metrics">
+        <div><span>Khối lượng so với trung vị 5 phiên trước</span><strong id="daily-volume-ratio">—</strong></div>
+        <div><span>Dao động cao–thấp so với giá mở cửa</span><strong id="daily-range">—</strong></div>
+        <div><span>Thay đổi giá cuối so với phiên trước</span><strong id="daily-close-change">—</strong></div>
+      </div>
+      <p class="comparison-note" id="daily-reference"></p>
+      <div class="table-scroll" id="ohlcv-selected">
+        <table aria-label="Giá và khối lượng SSI theo phiên">
+          <thead><tr><th scope="col">Mở cửa</th><th scope="col">Cao nhất</th><th scope="col">Thấp nhất</th><th scope="col">Đóng cửa / giá cuối</th><th scope="col">Khối lượng khớp</th></tr></thead>
+          <tbody><tr><td id="ohlcv-open"></td><td id="ohlcv-high"></td><td id="ohlcv-low"></td><td id="ohlcv-close"></td><td id="ohlcv-volume"></td></tr></tbody>
+        </table>
+      </div>
+      <div id="daily-history" hidden>
+        <h3>Phiên dùng làm đối chiếu</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Các phiên đối chiếu">
+          <table class="matrix">
+            <thead><tr><th scope="col">Phiên</th><th scope="col">Đóng cửa</th><th scope="col">Khối lượng khớp</th></tr></thead>
+            <tbody id="daily-history-rows"></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="comparison-note">Các số liệu theo nến ngày SSI. Độ sâu và chi phí quét cần Quote của phiên đã chọn.</p>
+    </section>
+
+    <section class="panel empty-workspace" id="empty-workspace" aria-labelledby="empty-title">
+      <h2 id="empty-title">Chưa có sổ lệnh</h2>
+      <p id="empty-guide">Chọn sàn, mã và ngày giao dịch rồi bấm Kiểm tra để mở dữ liệu phân tích.</p>
+    </section>
+
+    <section class="panel market-context" id="market-context" aria-label="Mã và mốc phát lại" hidden>
+      <div class="context-top">
+        <div class="instrument">
+          <div class="instrument-title"><span class="ticker" id="ticker"></span><span class="pill" id="exchange"></span></div>
+          <div class="instrument-state"><span id="session">—</span><span id="quote-state" class="quality-state"></span></div>
+        </div>
+        <div class="filters">
+          <label for="symbol"><span>Mã cổ phiếu</span><select id="symbol"></select></label>
+          <label for="day"><span>Ngày giao dịch</span><select id="day"></select></label>
+        </div>
+      </div>
+      <div class="context-bottom">
+        <div id="mode" class="badge"><span id="mode-text"></span></div>
+        <div class="playback">
+          <button id="play" class="button slim" type="button" aria-pressed="false">Phát</button>
+          <label for="timeline">Mốc phát lại</label>
+          <input id="timeline" type="range" min="0" max="0" value="0">
+          <span id="as-of">—</span>
+        </div>
+      </div>
+      <div id="quote-recovery" class="quote-recovery" hidden>
+        <p id="quote-warning" class="quote-warning" role="status"></p>
+        <button id="last-valid-quote" class="button slim" type="button" hidden>Đến mốc hợp lệ cuối cùng</button>
+      </div>
+    </section>
+
+    <section id="overview-view" aria-label="Tổng quan thanh khoản" hidden>
+      <section class="kpis" aria-label="Chỉ số thanh khoản">
+        <article class="kpi spread">
+          <p>Chênh lệch mua–bán</p>
+          <div id="spread" class="kpi-value">—</div>
+          <span id="spread-detail">—</span>
+          <dl class="best-quotes" aria-label="Giá tốt nhất">
+            <div><dt>Mua tốt nhất</dt><dd id="best-bid-quote">—</dd></div>
+            <div><dt>Bán tốt nhất</dt><dd id="best-ask-quote">—</dd></div>
+          </dl>
+        </article>
+        <article class="kpi bid"><p>Độ sâu bên mua</p><div id="bid-depth" class="kpi-value">—</div><span id="bid-detail">—</span></article>
+        <article class="kpi ask"><p>Độ sâu bên bán</p><div id="ask-depth" class="kpi-value">—</div><span id="ask-detail">—</span></article>
+        <article class="kpi imbalance"><p>Mất cân bằng sổ lệnh</p><div id="obi" class="kpi-value">—</div><span id="obi-detail">—</span></article>
+      </section>
+      <div class="markets">
+        <article class="panel trend">
+          <div class="panel-head">
+            <div><h2>Diễn biến thanh khoản</h2><p id="trend-description">Mỗi 5 giây · Tối đa 30 phút</p></div>
+            <div class="segments trend-modes" id="trend-modes" role="group" aria-label="Chỉ số trên biểu đồ">
+              <button type="button" data-metric="spread" aria-pressed="true">Spread</button>
+              <button type="button" data-metric="depth" aria-pressed="false">Độ sâu</button>
+              <button type="button" data-metric="obi" aria-pressed="false">OBI</button>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="chart" role="img" aria-label="Biểu đồ thanh khoản theo thời gian"></canvas>
+            <p class="empty chart-empty" id="chart-empty" hidden>Chưa có dữ liệu hợp lệ đến mốc này.</p>
+            <span id="chart-tooltip" class="chart-tooltip" hidden></span>
+          </div>
+        </article>
+        <article class="panel book">
+          <div class="panel-head"><div><h2>Sổ lệnh quan sát</h2><p>Mức giá và khối lượng đang chờ</p></div><span class="pill" id="mid">Giá giữa —</span></div>
+          <div id="book-tables" class="book-tables">
+            <div><h3 class="book-title bid-text"><span></span>Mua <small>Bid</small></h3><table><thead><tr><th scope="col" id="bid-price-heading">Giá VND</th><th scope="col" id="bid-volume-heading">Khối lượng CP</th></tr></thead><tbody id="bids"></tbody></table></div>
+            <div><h3 class="book-title ask-text"><span></span>Bán <small>Ask</small></h3><table><thead><tr><th scope="col" id="ask-price-heading">Giá VND</th><th scope="col" id="ask-volume-heading">Khối lượng CP</th></tr></thead><tbody id="asks"></tbody></table></div>
+          </div>
+          <p class="empty" id="book-empty" hidden>Không có sổ lệnh tại mốc này.</p>
+          <p class="book-limit" id="book-limit" hidden></p>
+          <div class="book-foot"><span id="source-time-label">Thời gian nguồn</span><strong id="source-time">—</strong></div>
+        </article>
+      </div>
+      <article class="panel depth-panel" aria-labelledby="depth-title">
+        <div class="panel-head">
+          <div><h2 id="depth-title">Độ sâu tích lũy theo giá</h2><p id="depth-description">Khối lượng cộng dồn từ mức giá tốt nhất của mỗi bên.</p></div>
+          <div class="depth-legend"><span class="depth-bid">Mua</span><span class="depth-ask">Bán</span></div>
+        </div>
+        <div id="depth-wrap" class="chart-wrap depth-wrap">
+          <canvas id="depth-chart" role="img" aria-label="Độ sâu tích lũy theo giá"></canvas>
+        </div>
+        <p id="depth-empty" class="empty" hidden>Cần các mức giá và khối lượng hợp lệ ở cả hai phía để vẽ độ sâu.</p>
+      </article>
+
+      <section class="panel comparison" aria-labelledby="comparison-title">
+        <div class="panel-head"><div><h2 id="comparison-title">So sánh thanh khoản</h2><p>Đối chiếu dữ liệu hợp lệ tại cùng giờ Việt Nam.</p></div></div>
+        <form id="comparison-form" class="comparison-controls">
+          <label><span>So sánh theo</span><select id="comparison-mode"><option value="symbol">Mã cổ phiếu</option><option value="day">Phiên giao dịch</option></select></label>
+          <label><span id="comparison-peer-label">Mã đối chiếu</span><select id="comparison-peer" required></select></label>
+          <label><span>Từ giờ</span><input type="time" id="comparison-from" required></label>
+          <label><span>Đến trước</span><input type="time" id="comparison-to" required></label>
+          <label><span>Chiều lệnh</span><select id="comparison-side"><option value="BUY">Mua</option><option value="SELL">Bán</option></select></label>
+          <label><span>Khối lượng (CP)</span><input type="text" inputmode="numeric" id="comparison-quantity" value="4000" autocomplete="off" required></label>
+        </form>
+        <p id="comparison-error" class="field-error" role="status" hidden></p>
+        <div id="comparison-output" hidden>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Bảng độ phủ theo mã và phiên">
+            <table class="matrix" aria-label="Độ phủ theo mã và phiên">
+              <caption>Độ phủ trong khung giờ đã chọn</caption>
+              <thead><tr><th scope="col">Mã · Phiên</th><th scope="col">Mốc hợp lệ / Mốc kỳ vọng</th><th scope="col">Độ phủ</th><th scope="col">Mốc đầu – cuối hợp lệ</th></tr></thead>
+              <tbody id="comparison-coverage"></tbody>
+            </table>
+          </div>
+          <p id="comparison-matched" class="comparison-note"></p>
+          <p id="comparison-cost-note" class="comparison-note" hidden></p>
+          <div id="comparison-metrics" class="table-scroll" tabindex="0" role="region" aria-label="Chỉ số thanh khoản so sánh">
+            <table class="matrix" aria-label="Chỉ số thanh khoản so sánh">
+              <thead><tr><th scope="col">Trung vị theo phút</th><th scope="col" id="comparison-first"></th><th scope="col" id="comparison-second"></th></tr></thead>
+              <tbody id="comparison-values"></tbody>
+            </table>
+          </div>
+          <p class="comparison-note">Độ phủ tính trên lưới 5 giây của khung giờ đã chọn. Chỉ số dùng các mốc có Quote hợp lệ ở cả hai bên. Chi phí dùng các mốc cả hai khớp đủ khối lượng yêu cầu.</p>
+        </div>
+      </section>
+    </section>
+
+    <section id="simulation-view" class="simulation-body" aria-label="Phân tích quy mô lệnh" hidden>
+      <article class="panel controls" aria-labelledby="execution-input-title">
+        <header class="panel-head"><h2 id="execution-input-title">Thông số lệnh</h2></header>
+        <span id="trade-label" class="input-label">Chiều lệnh</span>
+        <div id="side" class="segments two" role="group" aria-labelledby="trade-label">
+          <button type="button" data-side="BUY" aria-pressed="true">Mua</button>
+          <button type="button" data-side="SELL" aria-pressed="false">Bán</button>
+        </div>
+        <label class="input-label" for="quantity">Khối lượng yêu cầu</label>
+        <div class="quantity-box"><input id="quantity" type="text" inputmode="numeric" value="4000" autocomplete="off" aria-describedby="quantity-error"><span data-volume-unit>CP</span></div>
+        <div class="quick" aria-label="Khối lượng gợi ý"><button type="button" data-quantity="1000">1.000</button><button type="button" data-quantity="4000">4.000</button><button type="button" data-quantity="9000">9.000</button></div>
+        <p class="field-error" id="quantity-error" hidden></p>
+      </article>
+      <article class="panel sim-results" aria-labelledby="execution-result-title">
+        <div class="panel-head">
+          <div><h2 id="execution-result-title">Kết quả theo sổ lệnh</h2><p>Tính trên các mức giá hiển thị tại mốc đã chọn, chưa gồm phí và thuế.</p></div>
+          <button id="export" class="button slim" type="button">Tải JSON</button>
+        </div>
+        <p id="sim-source-note" class="comparison-note" hidden></p>
+        <div class="execution-highlight" id="execution-highlight" data-outcome="unavailable">
+          <div class="execution-ratio">
+            <span>Tỷ lệ khớp theo sổ lệnh</span>
+            <strong id="coverage">—</strong>
+            <div class="progress-track" role="progressbar" aria-label="Tỷ lệ khớp theo sổ lệnh" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="coverage-track" hidden><i></i></div>
+          </div>
+          <dl class="execution-volumes">
+            <div><dt>Khối lượng sổ lệnh đáp ứng</dt><dd id="filled">—</dd></div>
+            <div><dt>Khối lượng còn thiếu</dt><dd id="unfilled">—</dd></div>
+          </dl>
+          <p class="sim-status" id="sim-status" role="status"></p>
+        </div>
+        <div class="results">
+          <div><span>Giá bình quân phần khớp</span><strong id="vwap">—</strong></div>
+          <div><span>Chi phí quét sổ lệnh</span><strong id="sweep-cost">—</strong></div>
+          <div><span>Chi phí theo bps</span><strong id="sweep-bps">—</strong></div>
+        </div>
+        <div class="sim-foot"><span id="best-price">—</span><span id="sim-notional">—</span></div>
+        <details id="fill-detail"><summary>Khối lượng khớp theo mức giá</summary><table aria-label="Khối lượng khớp theo giá"><thead><tr><th scope="col">Giá (<span data-price-unit>VND</span>)</th><th scope="col">Khối lượng (<span data-volume-unit>CP</span>)</th></tr></thead><tbody id="fills"></tbody></table></details>
+      </article>
+      <section class="panel scenarios" aria-labelledby="budget-title">
+        <div class="panel-head"><div><h2 id="budget-title">Quy mô theo giới hạn chi phí quét</h2><p>Dựa trên chiều lệnh và các mức sổ lệnh tại mốc đang xem.</p></div></div>
+        <div class="results">
+          <div>
+            <label class="input-label" for="cost-budget">Giới hạn chi phí quét (bps)</label>
+            <input id="cost-budget" class="budget-input" type="text" inputmode="decimal" autocomplete="off" value="5" aria-describedby="budget-summary">
+          </div>
+          <div><span>Khối lượng tối đa trong giới hạn</span><strong id="budget-capacity">—</strong></div>
+          <div><span>Phần khối lượng yêu cầu vượt giới hạn</span><strong id="budget-excess">—</strong></div>
+        </div>
+        <p id="budget-summary" class="comparison-note"></p>
+        <div id="risk-conclusion" class="risk-conclusion" data-risk="pending">
+          <h3>Kết luận rủi ro thanh khoản</h3>
+          <div role="status">
+            <strong id="risk-result">—</strong>
+            <p id="risk-detail"></p>
+          </div>
+          <details>
+            <summary>Cách phân loại</summary>
+            <p>Tỷ lệ đáp ứng bằng lượng sổ lệnh đáp ứng chia lượng yêu cầu. Dưới 100% là thiếu độ sâu. Nếu đạt 100%, so chi phí quét với giới hạn bps đã chọn.</p>
+            <p>Chi phí quét (bps) = chi phí quét ÷ (giá đối ứng tốt nhất × lượng được đáp ứng) × 10.000. Giá tham chiếu là giá bán tốt nhất khi mua và giá mua tốt nhất khi bán. Web so với giới hạn trước khi làm tròn.</p>
+          </details>
+        </div>
+      </section>
+      <section class="panel scenarios" aria-labelledby="scenario-title">
+        <div class="panel-head"><div><h2 id="scenario-title">So sánh quy mô lệnh</h2><p>Cùng chiều mua hoặc bán và cùng sổ lệnh tại mốc đã chọn.</p></div></div>
+        <div id="scenario-output" class="table-scroll" tabindex="0" role="region" aria-label="Kết quả theo quy mô lệnh">
+          <table class="matrix" aria-label="Kết quả theo quy mô lệnh">
+            <thead><tr><th scope="col">Yêu cầu (<span data-volume-unit>CP</span>)</th><th scope="col">Khớp (<span data-volume-unit>CP</span>)</th><th scope="col">Còn thiếu (<span data-volume-unit>CP</span>)</th><th scope="col">Tỷ lệ khớp</th><th scope="col">VWAP phần khớp (<span data-price-unit>VND</span>)</th><th scope="col">Chi phí quét (<span data-cost-unit>VND</span>)</th><th scope="col">Chi phí quét (bps)</th></tr></thead>
+            <tbody id="scenario-rows"></tbody>
+          </table>
+        </div>
+        <p id="scenario-empty" class="empty" hidden>Cần sổ lệnh hợp lệ để so sánh quy mô.</p>
+      </section>
+    </section>
+
+    <details class="panel diagnostics" id="quality" hidden>
+      <summary>Chi tiết dữ liệu</summary>
+      <p id="source-description"></p>
+      <dl class="quality-counts">
+        <div><dt>Ngày có dữ liệu của mã</dt><dd id="file-days">—</dd></div>
+        <div><dt>Quote đã nhận đến mốc</dt><dd id="quotes-count">—</dd></div>
+        <div><dt>Bản ghi bị loại</dt><dd id="rejected-count">—</dd></div>
+        <div><dt>Mốc hợp lệ mỗi 5 giây</dt><dd id="points-count">—</dd></div>
+      </dl>
+      <p>Số ngày chỉ cho biết dữ liệu hiện diện. Xem độ phủ trong mục So sánh thanh khoản để biết số mốc hợp lệ trong khung giờ đã chọn.</p>
+      <details><summary>Công thức</summary><p>Spread bằng giá bán tốt nhất trừ giá mua tốt nhất. OBI là chênh lệch độ sâu chia tổng hai phía. Giá bình quân phần khớp (VWAP) tính theo số cổ phiếu mà sổ lệnh đáp ứng ở mỗi mức giá. Chi phí quét sổ lệnh so phần khớp với giá đối ứng tốt nhất.</p></details>
+    </details>
+  </main>
+</body>
+</html>
