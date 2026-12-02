@@ -80,7 +80,7 @@ Giải nén ZIP. Mở thư mục `LiquidityGuard-VN` có `README.md`, `collector
 3. Chạy lệnh để dán API nhằm thực hiện truy xuất dữ liệu (có thể chạy
 
    ```powershell
-  .\.venv\Scripts\python.exe -m collector.configure_ssi
+   .\.venv\Scripts\python.exe -m collector.configure_ssi
    ```
 
 4. Khởi động backend.
