@@ -1,0 +1,83 @@
+{
+  "OHLCV": {
+    "symbol": "HPG",
+    "trading_date": "2026-12-01",
+    "timeframe": "1d",
+    "open": "20000",
+    "high": "20300",
+    "low": "20000",
+    "close": "20300",
+    "volume": 14160200,
+    "value": "287452060000",
+    "price_unit": {
+      "documented": null,
+      "verified_live": false
+    }
+  },
+  "Quote": {
+    "symbol": "FPT",
+    "trading_time": "2026-12-02T14:13:04",
+    "bid_prices": [
+      "45300",
+      "45250",
+      "45200",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "bid_volumes": [
+      127800,
+      79400,
+      108300,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ask_prices": [
+      "45350",
+      "45400",
+      "45450",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "ask_volumes": [
+      12600,
+      57900,
+      40300,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "price_unit": {
+      "documented": null,
+      "verified_live": false
+    }
+  },
+  "Trade": {
+    "symbol": "FPT",
+    "trading_time": "2026-12-02T14:13:04.082000",
+    "price": "45300",
+    "quantity": 100,
+    "price_unit": {
+      "documented": "VND",
+      "verified_live": false
+    }
+  }
+}
