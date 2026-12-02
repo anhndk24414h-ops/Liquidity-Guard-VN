@@ -9,6 +9,45 @@ Gói nộp kèm **31 Quote SSI thật** của HPG, FPT và SSI ngày **02/12/202
 - [Bằng chứng từ SSI thật](docs/SSI-LIVE-RESULTS.md)
 - [Thu dữ liệu và triển khai nâng cao](docs/OPERATIONS.md)
 
+## Cấu trúc dự án
+
+```text
+LiquidityGuard-VN/
+├── collector/                   # Backend tra cứu và thu thập dữ liệu thị trường
+│   ├── serve.py                 # Khởi động web và phục vụ API tra cứu
+│   ├── capture_ssi.py           # Thu Quote từ SSI FastConnect
+│   ├── capture_neo.py           # Kết nối nguồn dữ liệu NEO API
+│   ├── configure_ssi.py         # Cài đặt hoặc cập nhật khóa SSI trên máy chạy
+│   ├── fetch_catalog.py         # Lấy danh mục mã chứng khoán
+│   ├── .env.example             # Mẫu cấu hình nguồn dữ liệu
+│   └── requirements.txt        # Thư viện Python
+├── dist/                        # Giao diện web và logic phân tích
+│   ├── index.html               # Màn hình chào, tổng quan và phân tích quy mô lệnh
+│   ├── app.js                   # Tra cứu, phát lại Quote và hiển thị kết quả
+│   ├── engine.js                # Tính spread, độ sâu, VWAP và chi phí quét
+│   ├── analysis.js              # So sánh thanh khoản và tính chỉ tiêu từ OHLCV
+│   ├── style.css                # Kiểu trình bày giao diện
+│   └── market-data/
+│       └── catalog.json         # Danh mục mã dùng cho ô chọn và tìm kiếm
+├── captures/                    # Quote SSI đã lưu để phát lại và đối chiếu
+│   └── on-demand/2026-12-02/HOSE/
+│       ├── FPT.json
+│       ├── HPG.json
+│       └── SSI.json
+├── docs/
+│   ├── OPERATIONS.md            # Hướng dẫn vận hành
+│   ├── QA.md                    # Ca kiểm thử và cách tái lập kết quả
+│   ├── SSI-LIVE-RESULTS.md       # Kết quả kiểm tra với SSI thực tế
+│   └── evidence/                # Bản tin và kết quả kiểm tra API đã lọc
+├── hosting/                     # Mã chuyển tiếp yêu cầu khi triển khai web
+├── scripts/                     # Công cụ đóng gói và chuẩn bị dữ liệu cho web
+├── tests/                       # Kiểm thử công thức, giao diện và backend
+├── report/
+│   └── Bao-cao-LiquidityGuard-VN.docx
+├── package.json                 # Lệnh kiểm thử JavaScript
+└── README.md                    # Giới thiệu, cài đặt và hướng dẫn sử dụng
+```
+
 ## 1. Cài đặt và mở web
 
 **Cần Python 3.10 trở lên**, khuyến nghị Python 3.12, cùng một trình duyệt như Chrome, Edge hoặc Firefox. Lần cài thư viện đầu tiên cần Internet. Node.js dùng cho bộ kiểm thử JavaScript và đóng gói bản triển khai. [Tải Python](https://www.python.org/downloads/)
@@ -38,7 +77,13 @@ Giải nén ZIP. Mở thư mục `LiquidityGuard-VN` có `README.md`, `collector
    .\.venv\Scripts\python.exe -m pip install -r .\collector\requirements.txt
    ```
 
-3. Khởi động backend.
+3. Chạy lệnh để dán API nhằm thực hiện truy xuất dữ liệu (có thể chạy
+
+   ```powershell
+  .\.venv\Scripts\python.exe -m collector.configure_ssi
+   ```
+
+4. Khởi động backend.
 
    ```powershell
    .\.venv\Scripts\python.exe -m collector.serve
